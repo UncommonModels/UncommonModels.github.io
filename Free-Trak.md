@@ -1,6 +1,6 @@
 ---
 title: "Free-Trak Standards"
-subtitle: "**Version:** 2026.10.23"
+subtitle: "**Version:** 2026.12.25"
 layout: default
 outline_numbering: true
 ---
@@ -20,7 +20,7 @@ Free-Trak is a proposed N scale module standard that combines the ease of use an
     1. Internal endplates for multi-piece modules that will always be assembled together may be of any width 6” or greater.
 2. Endplates height must be 2 3/4” (70mm) tall with adjustable feet.
     1. Module height must remain at 2 ¾” tall with no obstructions for the first 1/2” from the mating end of the module.
-3. Endplates must include a centered slot for wiring a maximum of 1/4” (6.35mm) above the bottom edge of the endplate, at minimum 1/2” (12.7mm) tall and 2” (25.4mm) wide with a minimum of 2” of clearance behind the slot to allow Anderson Powerpole connectors to be inserted easily.
+3. Endplates must include a centered slot for wiring a maximum of 1/4” (6.35mm) above the bottom edge of the endplate, at minimum 1/2” (12.7mm) tall and 2” (50.8mm) wide with a minimum of 2” of clearance behind the slot to allow Anderson Powerpole connectors to be inserted easily.
     1. The slot may not be left open to the bottom of the endplate, as this may cause wires to lift modules or cause other vertical alignment issues.
 4. Endplates must be constructed so as not to significantly warp.
 
@@ -102,6 +102,8 @@ RP 6. Accessory power is best provided by a DCC booster.
 ---
 
 **Changelog:**
+ - Version 2026.12.25
+     - Corrected the metric width of the endplate wiring slot: 2” is 50.8mm, not 25.4mm
  - Version 2026.10.23
      - Changed to date-based versioning
      - Numbering frozen
