@@ -1,6 +1,6 @@
 ---
 title: "Free-Trak Standards"
-subtitle: "**Version:** 2026.12.25.1"
+subtitle: "**Version:** 2026.12.25"
 layout: default
 outline_numbering: true
 ---
