@@ -20,6 +20,7 @@ Free-Trak is a proposed N scale module standard that combines the ease of use an
     1. Internal endplates for multi-piece modules that will always be assembled together may be of any width 6” or greater.
 2. Endplates height must be 2 3/4” (70mm) tall with adjustable feet.
     1. Module height must remain at 2 ¾” tall with no obstructions for the first 1/2” from the mating end of the module.
+    2. Height is measured to the underside of the Unitrack™.
 3. Endplates must include a centered slot for wiring a maximum of 1/4” (6.35mm) above the bottom edge of the endplate, at minimum 1/2” (12.7mm) tall and 2” (50.8mm) wide with a minimum of 2” of clearance behind the slot to allow Anderson Powerpole connectors to be inserted easily.
     1. The slot may not be left open to the bottom of the endplate, as this may cause wires to lift modules or cause other vertical alignment issues.
 4. Endplates must be constructed so as not to significantly warp.
@@ -29,7 +30,9 @@ Free-Trak is a proposed N scale module standard that combines the ease of use an
     1. Double track modules should use standard 33mm Kato™ Unitrack™ spacing at module ends.
     2. More tracks are allowed at the end plate to allow for flexible prototype modeling, but the center one or two tracks shall be considered the main line for connecting to other modules. All additional tracks at endplates shall be spaced at 33mm center to center.
     3. While Unitrack™ is required at endplates, the track between the endplates can be of the modeler’s choice. If code 55 is used, it must accomodate larger flanged wheelsets.
+    4. A single track endplate may be connected to a double track endplate only if the single track connects to one of the two main line tracks. This offsets the endplates by 16.5mm and is not advised; a transition module is preferred.
 2. Tracks must overhang the endplate by no less than 0.1mm and no more than 1mm at each endplate
+    1. An overhang of exactly 1mm also meets the T-Trak™ standard, and should be used on modules that will be connected to T-Trak™.
 3. The minimum turnout shall be #6 for the through-route
 4. The minimum through-route curve radius shall be 11” (282mm)
 
@@ -98,11 +101,17 @@ RP 4. Use of wireless throttles is strongly recommended
 RP 5. Module mounted buttons or knobs should be mounted so that forces applied are in the vertical direction (downward), not horizontally, to prevent modules from sliding.
 
 RP 6. Accessory power is best provided by a DCC booster.
+
+RP 7. Track should be straight for at least 6” (152mm) from each endplate. This is not required.
  
 ---
 
 **Changelog:**
  - Version 2026.12.25
+     - Clarified that module height is measured to the underside of the Unitrack™
+     - Clarified when single and double track endplates may be connected
+     - Noted that a 1mm track overhang also meets the T-Trak™ standard
+     - Added RP 7, recommending 6” of straight track at endplates
      - Corrected the metric width of the endplate wiring slot: 2” is 50.8mm, not 25.4mm
  - Version 2026.10.23
      - Changed to date-based versioning
