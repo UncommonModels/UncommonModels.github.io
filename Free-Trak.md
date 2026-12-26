@@ -107,12 +107,11 @@ RP 7. Track should be straight for at least 6” (152mm) from each endplate. Thi
 ---
 
 **Changelog:**
- - Version 2026.12.25.1
+ - Version 2026.12.25
      - Clarified that module height is measured to the underside of the Unitrack™
      - Clarified when single and double track endplates may be connected
      - Noted that a 1mm track overhang also meets the T-Trak™ standard
      - Added RP 7, recommending 6” of straight track at endplates
- - Version 2026.12.25
      - Corrected the metric width of the endplate wiring slot: 2” is 50.8mm, not 25.4mm
  - Version 2026.10.23
      - Changed to date-based versioning
