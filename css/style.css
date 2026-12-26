@@ -53,6 +53,9 @@ h1 {
 
 .footer-col { display: flex; flex-direction: column; gap: 8px; }
 
+.footer-links { display: block; columns: 2; column-gap: 32px; }
+.footer-links a { display: block; margin-bottom: 8px; break-inside: avoid; }
+
 .footer-head {
     font-family: "Jost", sans-serif;
     font-weight: 700;
