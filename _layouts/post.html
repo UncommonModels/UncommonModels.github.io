@@ -21,7 +21,7 @@
       {% if page.tags and page.tags.size > 0 %}
         <div class="post-tags mt-3 mb-4">
           {% for tag in page.tags %}
-          <span class="tag-badge">#{{ tag }}</span>
+          <span class="tag-badge">{{ tag }}</span>
           {% endfor %}
         </div>
         {% endif %}
