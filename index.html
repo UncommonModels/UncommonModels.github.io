@@ -31,7 +31,10 @@ title: Home
     <section id="news" class="container pb-5">
         <h2 class="jost-heavy text-light section-head">Latest News</h2>
         {% assign news_posts = site.posts | where_exp: "post", "post.categories contains 'news'" %}
-        {% if news_posts.size > 0 %}
+        {% comment %} Feature the newest post only when there are more than three {% endcomment %}
+        {% assign lead_count = 0 %}
+        {% if news_posts.size > 3 %}
+        {% assign lead_count = 1 %}
         {% assign lead = news_posts.first %}
         <a class="feature-card" href="{{ lead.url }}">
             {% if lead.image %}<div class="feature-media" style="background-image: url('{{ site.baseurl }}{{ lead.image }}');"></div>{% endif %}
@@ -48,9 +51,9 @@ title: Home
             </div>
         </a>
         {% endif %}
-        {% if news_posts.size > 1 %}
-        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4 mt-1">
-            {% for post in news_posts offset: 1 %}
+        {% if news_posts.size > 0 %}
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4{% if lead_count > 0 %} mt-1{% endif %}">
+            {% for post in news_posts offset: lead_count %}
             <div class="col">
                 <div class="card h-100 post-preview">
                     {% if post.image %}<img src="{{ site.baseurl }}{{ post.image }}" class="card-img-top" alt="{{ post.title }}">{% endif %}

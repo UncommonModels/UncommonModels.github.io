@@ -324,8 +324,8 @@ h3 {
     padding-top: 64px;
 }
 
-/* Latest News lead item: a wide horizontal card, so a single recent post reads
-   as a feature rather than one lonely column in a three-up grid. */
+/* Latest News lead item: a wide horizontal card for the newest post, shown only
+   when there are more than three news posts (see index.html). */
 .feature-card {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
