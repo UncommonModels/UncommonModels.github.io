@@ -548,6 +548,8 @@ h3 {
 
 /* Tag badges (match post pages) */
 .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+/* Card buttons use mt-auto, which can collapse to nothing in the tallest card. */
+.card-body .tag-list { margin-bottom: 20px; }
 .text-muted {
     color: var(--text-muted) !important;
 }
