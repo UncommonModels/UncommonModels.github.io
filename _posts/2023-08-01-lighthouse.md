@@ -2,6 +2,9 @@
 title: "Wings Neck Lighthouse"
 layout: post
 description: ''
+summary: "N scale model of the Cape Cod lighthouse, drawn from Coast Guard blueprints, with space for a 1/4\" LED in the tower."
+product_type: Structures
+scales: ['N']
 image: /assets/img/lighthouse.jpg
 purchase_link_shapeways: https://www.shapeways.com/product/QPKRKSJ3H/wings-neck-lighthouse?optionId=335079857&li=shops
 categories: ['project']

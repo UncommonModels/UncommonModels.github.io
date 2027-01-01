@@ -2,9 +2,12 @@
 title: "Dial Throttle"
 layout: post
 # description: "An M5Stack Dial handheld throttle for JMRI WiThrottle and LCC layouts."
+summary: "An M5Stack Dial handheld throttle for JMRI WiThrottle and LCC layouts."
+product_type: Electronics
+image_fit: contain
 image: /assets/img/dial-throttle.png
 project_link: /DialThrottle/
-project_link_text: "Read the Documentation"
+project_link_text: "Documentation"
 repo_link: https://github.com/ngpaladi/dial-throttle
 categories: ['project']
 # tags: ['LCC', 'WiThrottle', 'hardware']

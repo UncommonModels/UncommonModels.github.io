@@ -2,9 +2,12 @@
 title: "Track Planner"
 layout: post
 # description: "A model railroad track planner that runs in your browser."
+summary: "A model railroad track planner that runs in your browser."
+product_type: Software
+scales: ['HO', 'N']
 image: /assets/img/track-planner.png
 project_link: /trackplanner/
-project_link_text: "Open the Planner"
+project_link_text: "Try It"
 repo_link: https://github.com/UncommonModels/trackplanner
 categories: ['project']
 # tags: ['track planning', 'N scale', 'HO scale', 'modules']

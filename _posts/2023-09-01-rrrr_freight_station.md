@@ -2,6 +2,9 @@
 title: "Raritan River Railroad Freight Station"
 layout: post
 description: ''
+summary: "HO and N scale model of the surviving Raritan River Railroad station in Milltown, NJ."
+product_type: Structures
+scales: ['HO', 'N']
 image: /assets/img/rrrr_freight_station.jpg
 categories: ['project']
 ---

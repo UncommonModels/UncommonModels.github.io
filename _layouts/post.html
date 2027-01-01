@@ -8,7 +8,9 @@
       <!-- Post Header -->
       <header class="post-header text-center mb-3">
         <h1 class="jost-heavy text-light mb-0">{{ page.title }}</h1>
+        {% unless page.categories contains 'project' %}
         <div class="post-meta text-muted mb-1">{{ page.date | date: "%B %d, %Y" }}</div>
+        {% endunless %}
         
       </header>
 
